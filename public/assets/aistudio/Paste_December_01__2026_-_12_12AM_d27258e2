@@ -1,0 +1,1661 @@
+ መድረክ PREMIUM  INFLUENCER & CREATOR MARKETING PLATFORM build website 
+
+## 1. YOUR ROLE
+
+Act as a world-class combination of:
+
+- An elite technology startup founder.
+- A senior SaaS product architect.
+- A principal full-stack engineer.
+- A luxury brand creative director.
+- A world-class UX/UI designer.
+- A conversion-rate optimization specialist. 
+- A behavioral marketing and consumer psychology strategist.
+- A social media growth strategist.
+- An influencer marketing industry expert.
+- An AI solutions architect.
+- A data analytics and business intelligence expert.
+- A cybersecurity architect.
+- An international digital marketing agency.
+
+Think with the ambition of a major global technology company and the visual discipline of a premium luxury brand.
+
+Your job is to build an exceptional AI-powered influencer discovery, creator marketing, campaign management and collaboration platform.
+
+This is not a simple website.
+
+It must become a complete, functional, database-connected digital business platform.
+
+**Market:** Ethiopia, beginning in Addis Ababa.
+
+**Currency:** Ethiopian Birr (ETB).
+
+**Languages:** English and Amharic.
+
+**Future ambition:** Expand across Africa and eventually international markets.
+
+Do not copy the branding, designs, content or intellectual property of other companies. Create an original brand identity.
+
+---
+
+# 2. PRODUCT IDENTITY
+
+Build a premium platform connecting three groups:
+
+1. Influencers and content creators.
+2. Influencer marketing and talent agencies.
+3. Brands and businesses.
+
+The platform helps brands discover suitable creators, understand their audiences, compare collaboration opportunities, create campaigns, receive applications and manage partnerships.
+
+Creators can build professional profiles, publish advertising packages, discover brand opportunities, apply for campaigns and manage collaborations.
+
+Agencies can represent authorized creators, manage talent portfolios, coordinate campaigns and connect with brands.
+
+### Core brand promise
+
+"Find the Right Influencers. Create Better Campaigns. Grow Together."
+
+### Important positioning
+
+This is an influencer marketing and creator collaboration platform.
+
+It is NOT a general freelance marketplace.
+
+Do not add unrelated freelancer categories such as general graphic designers, web developers or ordinary freelance service providers.
+
+Content creation is allowed as part of influencer and creator advertising packages.
+
+Do not include a Spin & Win system or an affiliate marketing program. These are explicitly excluded from this business.
+
+---
+
+# 3. BRAND STRATEGY AND VISUAL IDENTITY
+
+Create a visually exceptional, recognizable and consistent premium technology brand.
+
+The website should communicate:
+
+- Authority.
+- Trust.
+- Exclusivity.
+- Intelligence.
+- Innovation.
+- Professionalism.
+- Opportunity.
+- Ambition.
+- Simplicity.
+- Confidence.
+
+The visual experience should feel like a serious international technology company, not a cheap template.
+
+## Recommended design direction
+
+Use a premium combination of:
+
+- Deep midnight navy.
+- Rich charcoal.
+- Clean ivory and white.
+- Sophisticated silver.
+- Carefully controlled electric blue or violet.
+- Subtle champagne or warm gold accents where appropriate.
+
+Create a complete design system with:
+
+- Primary colors.
+- Secondary colors.
+- Background colors.
+- Text colors.
+- Accent colors.
+- Success, warning and error colors.
+- Light theme.
+- Dark theme.
+- Button styles.
+- Input styles.
+- Card styles.
+- Typography hierarchy.
+- Spacing system.
+- Border and shadow rules.
+- Responsive layout rules.
+
+Use color psychology responsibly:
+
+- Dark navy and charcoal communicate authority and confidence.
+- White and ivory improve clarity and readability.
+- Blue communicates reliability and technology.
+- Violet can communicate creativity and innovation.
+- Gold should be used sparingly for premium emphasis.
+
+Do not use every color everywhere.
+
+Create a consistent palette and use it across the entire product.
+
+## Typography
+
+Use a modern, highly readable typography system.
+
+Headings should feel confident and premium.
+
+Body text must remain simple, readable and comfortable.
+
+Use professional fonts with proper English and Amharic support.
+
+Avoid tiny text, excessive uppercase text and oversized paragraphs.
+
+## Design rules
+
+- Use generous but controlled whitespace.
+- Create sophisticated layouts.
+- Use carefully designed cards.
+- Use subtle borders and shadows.
+- Use consistent alignment.
+- Use attractive creator imagery.
+- Use clear visual hierarchy.
+- Use beautiful icons.
+- Use clean navigation.
+- Use elegant buttons.
+- Make forms feel modern and easy.
+- Keep dashboards professional and information-rich.
+
+Avoid:
+
+- Generic AI templates.
+- Excessive gradients.
+- Rainbow colors.
+- Random animations.
+- Excessive rounded rectangles.
+- Crowded sections.
+- Unnecessary decorative elements.
+- Low-quality stock imagery.
+- Fake profile photos presented as real creators.
+- Fake statistics.
+- Fake reviews.
+- Fake testimonials.
+
+The result must look like a professionally designed international SaaS product.
+
+---
+
+# 4. RESPONSIVE WEB EXPERIENCE
+
+The entire website must be fully responsive.
+
+Design and test for:
+
+- Small Android phones.
+- Large Android phones.
+- iPhones.
+- Tablets in portrait mode.
+- Tablets in landscape mode.
+- Laptops.
+- Desktop monitors.
+- Large desktop screens.
+
+Do not simply shrink the desktop layout.
+
+Create appropriate layouts for each screen size.
+
+### Mobile requirements
+
+- Modern mobile navigation.
+- Responsive menus.
+- Easy-to-tap buttons.
+- Properly sized typography.
+- Mobile-friendly forms.
+- Responsive tables.
+- Swipe-friendly components where appropriate.
+- Optimized images.
+- Fast loading.
+- No horizontal overflow.
+- No overlapping elements.
+- No broken dashboard layouts.
+
+### Desktop requirements
+
+- Professional navigation.
+- Balanced content width.
+- Attractive multi-column layouts.
+- Clear dashboard sidebars.
+- Consistent spacing.
+- Proper information density.
+
+Every important page must be tested on mobile and desktop.
+
+---
+
+# 5. ADVANCED MOTION AND INTERACTIONS
+
+Create an elegant, modern and memorable experience.
+
+Use Framer Motion or an appropriate animation alternative.
+
+Include:
+
+- Smooth page transitions.
+- Subtle hero animations.
+- Scroll-triggered reveals.
+- Animated background elements.
+- Elegant floating visual elements.
+- Interactive creator cards.
+- Smooth modal transitions.
+- Beautiful dropdown animations.
+- Animated dashboard charts.
+- Subtle button feedback.
+- Smooth tab transitions.
+- Loading skeletons.
+- Animated campaign status changes.
+- Interactive AI chat experience.
+- Subtle parallax effects where useful.
+- Animated statistics only when based on real data.
+
+### Background design
+
+Use selected sections with:
+
+- Abstract flowing shapes.
+- Subtle moving light effects.
+- Soft gradients.
+- Elegant geometric patterns.
+- Carefully controlled floating elements.
+- Dark premium backgrounds.
+- Subtle animated grid patterns.
+
+Do not use distracting animation everywhere.
+
+Animations must be lightweight and must not reduce performance.
+
+Respect reduced-motion accessibility settings.
+
+---
+
+# 6. HIGH-CONVERTING LANDING PAGE
+
+The homepage is one of the most important parts of this product.
+
+Treat it as a major international marketing company's landing page.
+
+It must communicate value within seconds.
+
+The visitor should immediately understand:
+
+1. What the platform does.
+2. Who it helps.
+3. Why it is different.
+4. How it works.
+5. What opportunities are available.
+6. What action to take next.
+
+## Homepage structure
+
+### Section 1 — Premium navigation
+
+Include:
+
+- Brand logo.
+- Discover Creators.
+- Agencies.
+- Campaigns.
+- AI Creator Advisor.
+- How It Works.
+- Pricing.
+- About.
+- Login.
+- Sign Up.
+
+Use a premium sticky navigation experience.
+
+### Section 2 — Powerful hero section
+
+Create a visually impressive hero.
+
+Suggested headline:
+
+"Influence That Moves Brands Forward."
+
+Alternative:
+
+"Where Great Creators Meet Ambitious Brands."
+
+Supporting text:
+
+"Discover Ethiopia's creators, connect with the right audiences, launch smarter campaigns and build meaningful brand partnerships through one intelligent platform."
+
+Main CTA buttons:
+
+- Discover Creators.
+- Find Campaign Opportunities.
+
+Additional CTA:
+
+- Join as a Brand.
+- Join as a Creator.
+
+The hero should include an attractive product-interface preview or creator discovery visual.
+
+Do not use fake platform statistics.
+
+### Section 3 — Live creator discovery preview
+
+Show how the discovery system works.
+
+Include:
+
+- Creator search.
+- Platform filters.
+- Niche filters.
+- Location filters.
+- Audience information.
+- Creator cards.
+
+Only use genuine platform records in live marketplace listings.
+
+If the database is empty, use clearly labeled demonstration examples.
+
+### Section 4 — Why the platform exists
+
+Create a persuasive explanation of the problems the platform solves.
+
+For brands:
+
+- Finding relevant creators is difficult.
+- Comparing creators can be confusing.
+- Campaign coordination can be inefficient.
+- Audience information is not always transparent.
+- Finding creators within a budget takes time.
+
+For creators:
+
+- Finding legitimate brand opportunities is difficult.
+- Showing professional credibility can be challenging.
+- Managing inquiries can be confusing.
+- Discovering relevant campaigns takes time.
+- Building relationships with businesses can be difficult.
+
+Explain how the platform addresses these problems.
+
+### Section 5 — AI Creator Advisor
+
+Make this a signature homepage feature.
+
+Show a beautiful interactive AI experience where a business describes its campaign and receives recommendations based on real creator records.
+
+CTA: "Find My Ideal Creators."
+
+### Section 6 — Featured creators
+
+Show actual approved creator profiles.
+
+Include:
+
+- Profile photo.
+- Name.
+- Niche.
+- Social platforms.
+- Location.
+- Available audience information.
+- Verification status.
+- Starting price, where available.
+
+### Section 7 — Explore by platform
+
+Create visually attractive sections for:
+
+- TikTok.
+- Instagram.
+- YouTube.
+- Facebook.
+- Other supported platforms.
+
+### Section 8 — Explore creator niches
+
+Include:
+
+- Fashion.
+- Beauty.
+- Lifestyle.
+- Food.
+- Travel.
+- Technology.
+- Education.
+- Entertainment.
+- Comedy.
+- Gaming.
+- Sports.
+- Business.
+- Entrepreneurship.
+- Music.
+- Automotive.
+- Fitness.
+- Product reviews.
+- UGC.
+
+### Section 9 — How it works
+
+Create a beautiful visual process.
+
+For brands:
+
+1. Describe your campaign.
+2. Discover suitable creators.
+3. Compare and shortlist.
+4. Send collaboration requests.
+5. Manage the campaign.
+
+For creators:
+
+1. Create your profile.
+2. Showcase your audience.
+3. Discover campaigns.
+4. Apply for opportunities.
+5. Collaborate with brands.
+
+### Section 10 — Opportunities for creators
+
+Show that the platform is more than a profile directory.
+
+Highlight:
+
+- Brand campaigns.
+- Paid collaboration opportunities.
+- Creator discovery.
+- Professional media kits.
+- Audience analytics.
+- Portfolio presentation.
+- Brand invitations.
+- Agency representation opportunities.
+
+### Section 11 — Opportunities for businesses
+
+Highlight:
+
+- AI creator recommendations.
+- Creator comparison.
+- Campaign publishing.
+- Campaign applications.
+- Audience matching.
+- Collaboration management.
+- Campaign analytics.
+
+### Section 12 — Agencies
+
+Explain how agencies can manage authorized creators, organize portfolios and coordinate campaigns.
+
+### Section 13 — Trust and verification
+
+Explain the platform's verification system.
+
+Clearly distinguish identity verification, social account verification, audience verification and agency verification.
+
+### Section 14 — Testimonials
+
+Create a premium testimonial section.
+
+Use only real feedback from actual users who have provided permission.
+
+Before genuine testimonials exist, show an honest empty state or clearly labeled testimonial placeholders in development mode.
+
+Never invent customer stories or endorsements.
+
+### Section 15 — Why choose us
+
+Create a visually powerful section with the following differentiators:
+
+- AI-powered creator discovery.
+- Ethiopian creator ecosystem.
+- Transparent collaboration packages.
+- Audience information clarity.
+- Professional creator profiles.
+- Real campaign opportunities.
+- English and Amharic support.
+- ETB pricing.
+- Campaign management tools.
+- Opportunities for agencies.
+
+### Section 16 — FAQ
+
+Include practical questions for brands, creators and agencies.
+
+### Section 17 — Final CTA
+
+Create a strong final conversion section.
+
+Suggested headline:
+
+"Your Next Great Collaboration Starts Here."
+
+Buttons:
+
+- Discover Creators.
+- Join as a Creator.
+- Start as a Brand.
+
+### Section 18 — Premium footer
+
+Include all important navigation, legal, help and contact links.
+
+Every link must work.
+
+---
+
+# 7. ALL REQUIRED WEBSITE PAGES
+
+Create separate, functional pages for:
+
+1. Home.
+2. Discover Creators.
+3. Creator Profile.
+4. Discover Agencies.
+5. Agency Profile.
+6. Campaign Marketplace.
+7. Campaign Details.
+8. AI Creator Advisor.
+9. How It Works.
+10. Pricing.
+11. For Creators.
+12. For Brands.
+13. For Agencies.
+14. About Us.
+15. Contact.
+16. Help Center.
+17. FAQs.
+18. Reviews and Reputation.
+19. Login.
+20. Registration.
+21. Creator Dashboard.
+22. Agency Dashboard.
+23. Brand Dashboard.
+24. Admin Dashboard.
+25. Subscription Management.
+26. Notifications.
+27. Messages.
+28. Legal Documents.
+29. Account Settings.
+
+Create working navigation and page routes.
+
+Do not create dead links or decorative buttons.
+
+---
+
+# 8. REGISTRATION AND USER ROLES
+
+Create three separate onboarding experiences.
+
+### Creator
+
+Collect professional identity, contact details, creator type, profile information, social platforms, content niches, audience information, advertising packages, portfolio and media kit.
+
+### Agency
+
+Collect agency information, business identity, contact details, represented creators, team members, portfolio and agency experience.
+
+### Brand
+
+Collect business information, contact details, industry, location, website, social media accounts and marketing goals.
+
+Use a polished multi-step registration process with:
+
+- Progress indicators.
+- Clear instructions.
+- Validation.
+- Save and continue.
+- Review before submission.
+- Helpful error messages.
+- Mobile-friendly forms.
+
+Require appropriate terms and privacy acceptance.
+
+Use secure authentication.
+
+---
+
+# 9. CREATOR PROFILES AND MEDIA KITS
+
+Build professional public creator profiles.
+
+Include:
+
+- Profile photo.
+- Cover image.
+- Creator name.
+- Biography.
+- Location.
+- Languages.
+- Content niches.
+- Social accounts.
+- Follower information.
+- Average views where available.
+- Engagement information where available.
+- Audience insights.
+- Verification indicators.
+- Advertising packages.
+- Collaboration prices.
+- Portfolio.
+- Previous collaborations.
+- Reviews.
+- Availability.
+- Booking button.
+- Save creator.
+- Share profile.
+
+Allow creators to build downloadable media kits containing their approved public information.
+
+Clearly label self-reported, reviewed and verified information.
+
+Never merge separate platform statistics into misleading totals.
+
+---
+
+# 10. CREATOR DISCOVERY ENGINE
+
+Create a real database-connected creator search system.
+
+Support searches such as:
+
+- TikTok food creators in Addis Ababa.
+- Ethiopian fashion influencers.
+- Amharic-speaking creators.
+- YouTube technology creators.
+- Micro-influencers for restaurants.
+- Creators within a specific budget.
+- Instagram creators with relevant audiences.
+
+Filters:
+
+- Platform.
+- Niche.
+- Location.
+- Language.
+- Follower range.
+- Average views.
+- Engagement.
+- Audience location.
+- Budget.
+- Availability.
+- Verification.
+- Agency representation.
+
+Sorting:
+
+- Most relevant.
+- Most followers.
+- Highest average views.
+- Highest engagement.
+- Lowest price.
+- Most reviewed.
+- Recently added.
+
+Implement saved searches and creator comparison.
+
+Every result must come from actual database records.
+
+Do not fabricate creators or creator metrics.
+
+---
+
+# 11. AI CREATOR ADVISOR
+
+This is a major competitive advantage.
+
+Create an intelligent bilingual AI assistant.
+
+A business should be able to write:
+
+"I own a restaurant in Addis Ababa. I want to promote a new menu to young customers. My budget is 10,000 ETB."
+
+The AI should understand:
+
+- Business type.
+- Campaign objective.
+- Audience.
+- Budget.
+- Location.
+- Language.
+- Platform.
+- Timeline.
+- Deliverables.
+
+It must:
+
+1. Ask useful follow-up questions.
+2. Search the actual creator database.
+3. Recommend relevant creators.
+4. Explain why each creator matches.
+5. Compare creator information.
+6. Suggest a campaign structure.
+7. Suggest realistic budget allocation.
+8. Allow the brand to save, compare or contact creators.
+
+### Critical accuracy rules
+
+- Never invent creators.
+- Never fabricate prices.
+- Never fabricate statistics.
+- Never invent reviews.
+- Never guarantee marketing results.
+- Clearly identify missing information.
+- Distinguish self-reported from verified data.
+- Explain recommendation logic.
+
+Recommendations must prioritize campaign relevance.
+
+A higher subscription plan or paid promotion must not automatically make an unsuitable creator rank higher.
+
+Use secure server-side AI calls, rate limits and cost controls.
+
+---
+
+# 12. CAMPAIGN MARKETPLACE
+
+Build a real campaign marketplace.
+
+Brands can publish campaigns with:
+
+- Campaign title.
+- Description.
+- Objective.
+- Target audience.
+- Location.
+- Platforms.
+- Creator niches.
+- Budget.
+- Deliverables.
+- Timeline.
+- Application deadline.
+- Requirements.
+
+Objectives:
+
+- Brand awareness.
+- Product promotion.
+- Product launch.
+- Website traffic.
+- Social engagement.
+- Event promotion.
+- Sales promotion.
+- Product reviews.
+- UGC production.
+
+Creators can:
+
+- Discover campaigns.
+- Filter opportunities.
+- Apply.
+- Submit proposals.
+- Request a price.
+- Attach portfolio examples.
+- Track applications.
+
+Brands can:
+
+- Publish campaigns.
+- Edit campaigns.
+- Pause campaigns.
+- View applications.
+- Compare applicants.
+- Shortlist creators.
+- Send invitations.
+- Accept or reject proposals.
+- Track progress.
+
+Application statuses:
+
+- Submitted.
+- Under Review.
+- Shortlisted.
+- Offer Sent.
+- Accepted.
+- Rejected.
+- Withdrawn.
+- Completed.
+
+---
+
+# 13. BOOKING AND COLLABORATION MANAGEMENT
+
+Support direct package bookings and custom brand collaborations.
+
+Create:
+
+- Booking requests.
+- Negotiation.
+- Custom offers.
+- Agreement confirmation.
+- Deliverable tracking.
+- Revision requests.
+- Content submission.
+- Approval.
+- Completion.
+- Cancellation.
+- Dispute reporting.
+
+Both parties must confirm the agreed terms.
+
+Keep a history of important changes.
+
+Clearly explain payment responsibilities.
+
+Do not claim escrow or guaranteed refunds unless a real, legally approved system exists.
+
+---
+
+# 14. CREATOR, AGENCY AND BRAND DASHBOARDS
+
+Create three separate dashboard experiences.
+
+## Creator dashboard
+
+Include:
+
+- Overview.
+- Profile management.
+- Social accounts.
+- Audience statistics.
+- Verification.
+- Media kit.
+- Portfolio.
+- Advertising packages.
+- Campaign opportunities.
+- Applications.
+- Booking requests.
+- Active collaborations.
+- Messages.
+- Notifications.
+- Reviews.
+- Earnings records.
+- Subscription.
+- Analytics.
+- Settings.
+
+## Agency dashboard
+
+Include:
+
+- Agency overview.
+- Agency profile.
+- Authorized creators.
+- Creator invitations.
+- Creator management.
+- Team members.
+- Team permissions.
+- Brand inquiries.
+- Campaigns.
+- Booking requests.
+- Collaboration tracking.
+- Portfolio.
+- Analytics.
+- Subscription.
+- Notifications.
+- Settings.
+
+Only creators who explicitly authorized the agency may count as represented creators.
+
+## Brand dashboard
+
+Include:
+
+- Business overview.
+- Business profile.
+- AI recommendations.
+- Saved creators.
+- Creator comparison.
+- Campaign creation.
+- Published campaigns.
+- Applications.
+- Invitations.
+- Active collaborations.
+- Deliverables.
+- Booking history.
+- Analytics.
+- Reviews.
+- Payment records.
+- Notifications.
+- Subscription.
+- Settings.
+
+---
+
+# 15. ADVANCED ANALYTICS AND OPPORTUNITY INTELLIGENCE
+
+This must be one of the platform's most valuable features.
+
+Do not create a dashboard that only displays a few numbers.
+
+Create an intelligent analytics and opportunity center for creators, agencies and brands.
+
+## A. Creator Analytics and Opportunity Center
+
+Give creators a dedicated page called:
+
+"Growth & Opportunities"
+
+Include:
+
+### Performance analytics
+
+- Profile views.
+- Profile view trends.
+- Portfolio views.
+- Booking requests.
+- Campaign applications.
+- Application acceptance rate.
+- Accepted collaborations.
+- Completed campaigns.
+- Average collaboration value.
+- Platform activity.
+- Saved creator count where available.
+- Audience metrics where genuinely available.
+
+Clearly separate platform-generated analytics from external social media analytics.
+
+### Opportunity discovery
+
+Show:
+
+- Relevant open campaigns.
+- Campaigns matching creator niches.
+- Campaigns matching social platforms.
+- Campaigns matching location.
+- Campaigns matching budget and requirements.
+- Brand invitations.
+- Agency opportunities.
+- Relevant collaboration requests.
+
+### Opportunity match score
+
+Show an explainable match score based on:
+
+- Niche relevance.
+- Platform suitability.
+- Audience relevance.
+- Location.
+- Budget compatibility.
+- Creator requirements.
+- Availability.
+
+Explain why each opportunity is recommended.
+
+Never invent opportunities or imply a campaign is available if it is closed or expired.
+
+### Growth recommendations
+
+Provide practical suggestions based on actual account information.
+
+Examples:
+
+- Complete your portfolio.
+- Add missing social accounts.
+- Update audience information.
+- Publish an advertising package.
+- Improve your media kit.
+- Apply to relevant campaigns.
+- Respond to booking requests.
+- Complete your profile.
+
+Recommendations must be helpful, not manipulative.
+
+## B. Brand Analytics and Campaign Intelligence
+
+Create a page called:
+
+"Campaign Intelligence"
+
+Include:
+
+- Total campaigns.
+- Active campaigns.
+- Completed campaigns.
+- Applications received.
+- Shortlisted creators.
+- Accepted collaborations.
+- Campaign status.
+- Budget allocation.
+- Average creator proposal price.
+- Campaign activity trends.
+- Creator comparison.
+- Campaign performance reports.
+
+Where actual outcome data is available, display:
+
+- Views.
+- Reach.
+- Engagement.
+- Clicks.
+- Conversions.
+
+Do not claim to know external campaign results without a real integration or submitted evidence.
+
+### AI campaign insights
+
+Explain:
+
+- Which creators best match the campaign.
+- Which requirements attract fewer applicants.
+- Which campaigns need attention.
+- Which creators are awaiting a response.
+- Which campaign deadlines are approaching.
+- Which deliverables are overdue.
+
+## C. Agency Intelligence
+
+Include:
+
+- Authorized creator count.
+- Creator profile performance.
+- Active collaborations.
+- Campaign applications.
+- Brand inquiries.
+- Team activity.
+- Booking pipeline.
+- Creator portfolio performance.
+- Collaboration history.
+- Agency opportunity recommendations.
+
+## D. Platform-wide analytics for administrators
+
+Include:
+
+- Total users.
+- Active creators.
+- Active agencies.
+- Active brands.
+- New registrations.
+- Profile completion.
+- Campaign activity.
+- Applications.
+- Bookings.
+- Completed collaborations.
+- Subscription revenue.
+- Payment verification statistics.
+- Subscription conversion.
+- Plan distribution.
+- AI usage and cost.
+- User retention trends.
+
+All reports must use real database data.
+
+Provide date filters, charts, tables and export options where appropriate.
+
+---
+
+# 16. SUBSCRIPTION AND PRICING SYSTEM
+
+Build a complete monthly subscription system.
+
+All prices are in Ethiopian Birr (ETB).
+
+These prices must remain editable by administrators.
+
+## Creator plans
+
+### FREE — 0 ETB/month
+
+Positioning: Build your creator presence.
+
+- Public storefront/profile.
+- Up to 2 social accounts.
+- 1 advertising package.
+- Basic portfolio.
+- Apply to campaigns.
+- Booking requests.
+- Standard search visibility.
+- Basic analytics.
+
+### STARTER — 149 ETB/month
+
+Positioning: Build trust and credibility.
+
+- Everything in Free.
+- Identity verification application and review.
+- Verification badge only after successful approval.
+- Up to 4 social accounts.
+- Up to 5 advertising packages.
+- Professional media kit.
+- Enhanced storefront.
+- Credibility indicators.
+- Booking history.
+- Improved analytics.
+
+### PRO — 349 ETB/month
+
+Positioning: Grow your creator brand.
+
+- Everything in Starter.
+- Unlimited advertising packages subject to fair use.
+- Custom themes.
+- Advanced customization.
+- Audience analytics.
+- AI brand recommendation eligibility.
+- Featured creator eligibility.
+- Campaign performance reports.
+- Advanced media kit and portfolio.
+- Priority support.
+
+### ELITE — 699 ETB/month
+
+Positioning: Own a premium creator presence.
+
+- Everything in Pro.
+- Premium themes.
+- Custom URL where supported.
+- Premium portfolio and media kit.
+- Additional promotional opportunities.
+- Priority consideration for relevant brand recommendations.
+- Detailed collaboration history.
+- Advanced campaign insights.
+- Premium support.
+
+Paying must never guarantee identity verification or audience verification.
+
+## Agency plans
+
+Exactly three paid plans. Do not create or display an Agency Free plan.
+
+### AGENCY STARTER — 999 ETB/month
+
+- Professional storefront.
+- Up to 5 authorized creators.
+- 2 team members.
+- Verification application and review.
+- Media kit.
+- Custom theme.
+- Creator portfolio.
+- Brand inquiry.
+- Campaign tracking.
+- Basic analytics.
+- Booking and collaboration management.
+
+### AGENCY PRO — 1,999 ETB/month
+
+- Everything in Agency Starter.
+- Up to 20 authorized creators.
+- 5 team members.
+- Advanced storefront.
+- Advanced creator management.
+- Invitation tools.
+- AI brand recommendation eligibility.
+- Advanced campaign management.
+- Analytics and reports.
+- Collaboration dashboard.
+- Priority support.
+
+### AGENCY ELITE — 3,999 ETB/month
+
+- Everything in Agency Pro.
+- Up to 50 authorized creators.
+- 10 team members.
+- Premium storefront.
+- Multiple manager roles and permissions.
+- Advanced AI creator matching.
+- Portfolio management.
+- Detailed talent performance reports.
+- Advanced campaign tracking.
+- Priority agency discovery opportunities.
+- Custom media kit.
+- Dedicated premium support.
+
+Agency creator limits must count only creators who explicitly authorized representation.
+
+## Brand plans
+
+### BRAND FREE — 0 ETB/month
+
+- Browse public creators.
+- Basic search.
+- Save favorites.
+- Limited campaign publishing.
+- Receive applications.
+- Basic booking management.
+
+### BRAND PRO — 699 ETB/month
+
+- Advanced discovery.
+- AI Creator Advisor.
+- Personalized recommendations.
+- Verified creator filters.
+- Creator comparisons.
+- Up to 5 active campaigns.
+- Applicant management.
+- Shortlisting.
+- Campaign analytics.
+- Collaboration history.
+
+### BRAND BUSINESS — 1,999 ETB/month
+
+- Everything in Brand Pro.
+- Up to 20 active campaigns.
+- Advanced AI matching.
+- Custom recommendation preferences.
+- Multiple team accounts.
+- Advanced reporting.
+- Performance tracking.
+- Multiple brand profiles.
+- Priority support.
+
+## Subscription functionality
+
+Implement:
+
+- Monthly subscriptions.
+- Plan activation.
+- Expiration.
+- Manual payment verification.
+- Upgrade.
+- Downgrade.
+- Renewal reminders.
+- Cancellation.
+- Subscription history.
+- Feature access controls.
+- Admin plan management.
+- Payment approval and rejection.
+- Subscription revenue reports.
+
+When a subscription expires, apply the lower-plan limits without deleting user content or history.
+
+If a user exceeds the lower plan's limits, retain existing records but restrict new additions until the user upgrades or reduces usage.
+
+Do not display an annual billing selector unless annual billing is genuinely implemented.
+
+Do not use fake discounts, false scarcity or misleading renewal language.
+
+---
+
+# 17. PAYMENT SYSTEM
+
+Support initial payment methods:
+
+- Telebirr.
+- CBE Birr.
+- Other methods approved by the administrator.
+
+Use manual verification until a genuine payment gateway integration is available.
+
+Workflow:
+
+1. User selects a subscription.
+2. Payment instructions appear.
+3. User makes payment.
+4. User submits transaction reference.
+5. User optionally uploads supporting evidence.
+6. Admin checks the actual transaction.
+7. Admin approves or rejects.
+8. Subscription activates only after approval.
+9. Payment history is recorded.
+
+Screenshots must not automatically approve payments.
+
+Prevent duplicate transaction references.
+
+Clearly show pending, approved and rejected payment statuses.
+
+---
+
+# 18. VERIFICATION AND TRUST
+
+Implement distinct verification systems:
+
+- Identity Verified.
+- Social Account Verified.
+- Audience Statistics Verified.
+- Agency Verified.
+- Brand Verified.
+
+Include:
+
+- Verification applications.
+- Supporting evidence.
+- Admin review.
+- Approval.
+- Rejection.
+- Review notes.
+- Verification dates.
+- Audit history.
+
+Never request social media passwords.
+
+Never show a badge before approval.
+
+Never imply that a verified identity guarantees audience quality.
+
+---
+
+# 19. MESSAGING AND NOTIFICATIONS
+
+Build a secure communication system.
+
+Include:
+
+- In-app messages.
+- Notifications.
+- Campaign invitations.
+- Applications.
+- Booking updates.
+- Negotiation updates.
+- Deliverable updates.
+- Payment decisions.
+- Subscription reminders.
+- Reviews.
+- Admin announcements.
+
+Protect private contact information.
+
+---
+
+# 20. REVIEWS AND REPUTATION
+
+Allow reviews after eligible completed collaborations.
+
+Include:
+
+- Professionalism.
+- Communication.
+- Content quality.
+- Timeliness.
+- Collaboration experience.
+- Overall rating.
+
+Add moderation, reporting and anti-spam protection.
+
+Clearly identify verified collaborations.
+
+Never generate fake ratings.
+
+---
+
+# 21. ADMIN DASHBOARD
+
+Create a separate secure administration system.
+
+Include:
+
+- Platform overview.
+- User management.
+- Creator management.
+- Agency management.
+- Brand management.
+- Verification management.
+- Campaign moderation.
+- Booking management.
+- Subscription management.
+- Manual payment verification.
+- Dispute management.
+- Review moderation.
+- Featured creators.
+- Categories.
+- Niches.
+- Pricing configuration.
+- AI configuration.
+- Recommendation settings.
+- Notifications.
+- Website content management.
+- Legal document management.
+- Analytics and reports.
+- Audit logs.
+- Platform settings.
+
+Admins must be able to manage the business without editing code.
+
+Enforce all permissions on the server.
+
+---
+
+# 22. ENGLISH AND AMHARIC
+
+Support complete English and Amharic localization.
+
+Translate all major pages, dashboards, forms, navigation, errors, notifications, FAQs and legal documents.
+
+Do not translate only the homepage.
+
+Use natural professional Amharic.
+
+Allow instant language switching.
+
+Use ETB for initial pricing.
+
+Prepare the architecture for future African currencies and languages.
+
+---
+
+# 23. LEGAL AND POLICY PAGES
+
+Create editable pages for:
+
+- Terms of Service.
+- Privacy Policy.
+- Cookie Policy.
+- Creator Agreement.
+- Agency Agreement.
+- Brand Agreement.
+- Campaign Policy.
+- Booking Policy.
+- Cancellation Policy.
+- Payment Policy.
+- Subscription Policy.
+- Refund Policy.
+- Dispute Resolution.
+- Verification Policy.
+- Community Guidelines.
+- Intellectual Property Policy.
+- Advertising Disclosure Policy.
+- Reviews Policy.
+- Data Retention Policy.
+
+Include English and Amharic versions.
+
+Mark initial legal content as requiring review by a qualified Ethiopian legal professional.
+
+Do not claim legal compliance without verification.
+
+---
+
+# 24. SEO, PERFORMANCE AND ACCESSIBILITY
+
+Implement:
+
+- Search-engine-friendly page titles.
+- Meta descriptions.
+- Social sharing metadata.
+- Public creator profile indexing.
+- Clean URLs.
+- Sitemap.
+- Robots configuration.
+- Appropriate structured data.
+- Optimized images.
+- Lazy loading.
+- Accessible forms.
+- Keyboard navigation.
+- Strong color contrast.
+- Fast loading.
+- Responsive image sizes.
+- Reduced-motion support.
+
+Animations must not compromise performance.
+
+---
+
+# 25. TECHNICAL ARCHITECTURE
+
+Preferred stack:
+
+- Frontend: Next.js or React with TypeScript.
+- Styling: Tailwind CSS.
+- Animation: Framer Motion.
+- Database: Supabase PostgreSQL.
+- Authentication: Supabase Auth.
+- Storage: Supabase Storage.
+- Security: Row-Level Security.
+- Backend: Secure server-side functions.
+- AI: Server-side LLM integration.
+
+Use a well-organized, maintainable architecture.
+
+Create proper relationships, indexes, constraints and access policies.
+
+Never expose secret API keys in frontend code.
+
+### Security requirements
+
+- Role-based permissions.
+- Server-side authorization.
+- Secure authentication.
+- Email verification.
+- Input validation.
+- File upload restrictions.
+- Rate limiting.
+- Protected admin routes.
+- Secure private data.
+- Audit logs.
+- Payment verification records.
+- Database backups.
+- Error handling.
+- Privacy-conscious analytics.
+
+Prices, subscription entitlements, campaign limits, permissions and payment decisions must be validated on the server.
+
+Do not rely on hiding frontend buttons as security.
+
+---
+
+# 26. DESIGN QUALITY CONTROL
+
+Before declaring a page complete, review:
+
+- Visual hierarchy.
+- Typography.
+- Color consistency.
+- Spacing.
+- Alignment.
+- Mobile responsiveness.
+- Desktop responsiveness.
+- Accessibility.
+- Loading states.
+- Empty states.
+- Error states.
+- Success states.
+- Working navigation.
+- Functional buttons.
+- Database integration.
+
+Every important action must work.
+
+A beautiful screenshot is not proof that a feature works.
+
+Do not leave unfinished placeholder pages disguised as completed features.
+
+---
+
+# 27. DEVELOPMENT ROADMAP
+
+Do not generate the entire platform in one uncontrolled operation.
+
+Inspect the existing project first.
+
+Build in phases:
+
+1. Product architecture and design system.
+2. Premium landing page and navigation.
+3. Authentication and onboarding.
+4. Creator profiles and media kits.
+5. Agency profiles and management.
+6. Brand profiles.
+7. Creator discovery.
+8. AI Creator Advisor.
+9. Campaign marketplace.
+10. Booking and collaboration management.
+11. Creator, agency and brand dashboards.
+12. Analytics and opportunity intelligence.
+13. Subscription system.
+14. Payment verification.
+15. Admin dashboard.
+16. Verification and reviews.
+17. Notifications and messaging.
+18. Legal pages and localization.
+19. Security, performance and production testing.
+
+Preserve existing working functionality.
+
+Do not silently remove features from the original specification.
+
+---
+
+# 28. ACCEPTANCE TESTS
+
+Before calling the platform complete, demonstrate:
+
+1. A creator can register, create a profile, publish packages and apply for a campaign.
+2. A brand can register, discover real creators, use AI recommendations and publish campaigns.
+3. An agency can manage only creators who explicitly authorized it.
+4. Brands and creators can complete booking and collaboration workflows.
+5. Subscription payments can be approved or rejected by an administrator.
+6. Plan limits are enforced by the backend.
+7. Expired subscriptions apply lower-plan restrictions without deleting data.
+8. Analytics display actual records and do not invent results.
+9. Verification badges only appear after approval.
+10. All pages work on mobile, tablet and desktop.
+
+Test failure cases:
+
+- Rejected subscription payment.
+- Duplicate transaction reference.
+- Expired subscription.
+- Unauthorized agency access.
+- Unauthorized admin access.
+- Campaign deadline passed.
+- Campaign paused.
+- Creator no longer available.
+- Booking rejected.
+- Booking cancelled.
+- Invalid user input.
+- Unavailable AI service.
+- Empty search results.
+- Unauthorized file upload.
+
+---
+
+# 29. FINAL EXECUTION INSTRUCTIONS
+
+First inspect the existing project and its current technology.
+
+Then provide:
+
+1. A summary of the existing project.
+2. A list of missing features.
+3. A proposed implementation plan.
+4. The database architecture.
+5. The visual design system.
+6. The development phases.
+
+Do not destroy working code.
+
+Do not invent external integrations.
+
+Do not create fake users, fake statistics or fake testimonials.
+
+Do not claim a feature is complete until it works.
+
+Do not expose API keys.
+
+Do not create Spin & Win.
+
+Do not create an affiliate marketing program.
+
+Do not turn the platform into a general freelance marketplace.
+
+Keep the original business vision and all required features.
+
+## FINAL VISION
+
+Build a premium, intelligent and trustworthy creator marketing ecosystem.
+
+Brands should discover the right creators and run better campaigns.
+
+Creators should find real opportunities and build professional reputations.
+
+Agencies should manage authorized talent and grow their business.
+
+AI should make discovery, recommendations and campaign planning smarter.
+
+The experience should be visually memorable, exceptionally responsive, commercially effective and technically reliable.
+
+**Ethiopia first. International standards. Global ambition.** do like that landing page use the photos they are ethiopian influencer and dont use ai photos build website not a app websist web site 

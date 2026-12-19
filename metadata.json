@@ -1,0 +1,6 @@
+{
+  "name": "መድረክ (Medrek) — Ethiopian Influencer & Creator Marketing Platform",
+  "description": "AI-powered influencer discovery, creator marketing, campaign management, and collaboration platform built for Ethiopia (ETB, English & Amharic).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

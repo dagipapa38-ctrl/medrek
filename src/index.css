@@ -1,0 +1,251 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  :root {
+    --font-display: 'Plus Jakarta Sans', 'Noto Sans Ethiopic', system-ui, sans-serif;
+    --font-sans: 'Manrope', 'Inter', 'Noto Sans Ethiopic', system-ui, sans-serif;
+    --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+
+    /* Liquid Violet Luxury Tokens */
+    --lv-midnight: #060814;
+    --lv-navy: #0B0F24;
+    --lv-navy-soft: #111633;
+    --lv-violet: #7C3AED;
+    --lv-electric: #9333EA;
+    --lv-lilac: #C084FC;
+    --lv-ivory: #F7F4EE;
+    --lv-ivory-card: #FFFFFF;
+    --lv-ivory-border: #E5DFD3;
+    --lv-ivory-ink: #0E1124;
+    --lv-gold: #D97706;
+  }
+
+  html {
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+  }
+
+  .font-mono-tabular {
+    font-family: var(--font-mono);
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+/* ================= 3D LIQUID & GLASSMORPHISM KEYFRAMES ================= */
+
+@keyframes liquidDriftA {
+  0%, 100% {
+    transform: translate3d(-4%, -3%, 0) scale(1) rotate(0deg);
+  }
+  50% {
+    transform: translate3d(6%, 5%, 0) scale(1.1) rotate(10deg);
+  }
+}
+
+@keyframes liquidDriftB {
+  0%, 100% {
+    transform: translate3d(4%, 3%, 0) scale(1.06) rotate(0deg);
+  }
+  50% {
+    transform: translate3d(-6%, -4%, 0) scale(0.94) rotate(-10deg);
+  }
+}
+
+@keyframes liquidDriftC {
+  0%, 100% {
+    transform: translate3d(0%, 2%, 0) scale(0.96);
+  }
+  50% {
+    transform: translate3d(-4%, -5%, 0) scale(1.08);
+  }
+}
+
+@keyframes liquidFloatPortrait {
+  0%, 100% {
+    transform: translate3d(0, 0px, 0);
+  }
+  50% {
+    transform: translate3d(0, -10px, 0);
+  }
+}
+
+@keyframes liquidFloatReverse {
+  0%, 100% {
+    transform: translate3d(0, -6px, 0);
+  }
+  50% {
+    transform: translate3d(0, 6px, 0);
+  }
+}
+
+@keyframes sheenSweep {
+  0% {
+    transform: translate3d(-130%, 0, 0) skewX(-20deg);
+  }
+  100% {
+    transform: translate3d(240%, 0, 0) skewX(-20deg);
+  }
+}
+
+@keyframes shimmerPulse {
+  0%, 100% {
+    opacity: 0.55;
+  }
+  50% {
+    opacity: 0.9;
+  }
+}
+
+.liquid-blob-a {
+  animation: liquidDriftA 16s cubic-bezier(0.42, 0, 0.58, 1) infinite;
+  will-change: transform;
+}
+
+.liquid-blob-b {
+  animation: liquidDriftB 20s cubic-bezier(0.42, 0, 0.58, 1) infinite;
+  will-change: transform;
+}
+
+.liquid-blob-c {
+  animation: liquidDriftC 24s cubic-bezier(0.42, 0, 0.58, 1) infinite;
+  will-change: transform;
+}
+
+.liquid-float-slow {
+  animation: liquidFloatPortrait 7s ease-in-out infinite;
+  will-change: transform;
+}
+
+.liquid-float-reverse {
+  animation: liquidFloatReverse 8.5s ease-in-out infinite;
+  will-change: transform;
+}
+
+/* ================= GLASSMORPHISM SURFACES ================= */
+
+.glass-card {
+  background: rgba(255, 255, 255, 0.82);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(14, 17, 36, 0.08);
+  box-shadow: 0 18px 46px -22px rgba(24, 16, 60, 0.16), inset 0 1px 0 rgba(255, 255, 255, 0.95);
+}
+
+.dark .glass-card {
+  background: linear-gradient(145deg, rgba(255, 255, 255, 0.075), rgba(124, 58, 237, 0.035));
+  backdrop-filter: blur(22px);
+  -webkit-backdrop-filter: blur(22px);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  box-shadow: 0 22px 54px -18px rgba(4, 5, 18, 0.72), inset 0 1px 0 rgba(255, 255, 255, 0.14);
+}
+
+.glass-card-ivory {
+  background: rgba(255, 255, 255, 0.78);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border: 1px solid rgba(14, 17, 36, 0.08);
+  box-shadow: 0 22px 50px -24px rgba(17, 14, 48, 0.18), inset 0 1px 0 rgba(255, 255, 255, 0.95);
+}
+
+.section-ivory {
+  background:
+    radial-gradient(circle at 12% 14%, rgba(124, 58, 237, 0.08), transparent 44%),
+    radial-gradient(circle at 88% 82%, rgba(168, 85, 247, 0.07), transparent 42%),
+    #F7F4EE;
+  color: #0E1124;
+}
+
+.section-midnight {
+  background:
+    radial-gradient(circle at 18% 12%, rgba(124, 58, 237, 0.24), transparent 42%),
+    radial-gradient(circle at 82% 85%, rgba(79, 70, 229, 0.2), transparent 45%),
+    #070A18;
+  color: #F8FAFC;
+}
+
+/* ================= 3D CARD HOVER & LIQUID BUTTONS ================= */
+
+.card-float-3d {
+  transition: transform 320ms cubic-bezier(0.16, 1, 0.3, 1), box-shadow 320ms cubic-bezier(0.16, 1, 0.3, 1), border-color 260ms ease;
+  transform-style: preserve-3d;
+}
+
+.card-float-3d:hover {
+  transform: perspective(1000px) translate3d(0, -5px, 10px) rotateX(1.2deg);
+  border-color: rgba(139, 92, 246, 0.55);
+  box-shadow: 0 28px 64px -18px rgba(124, 58, 237, 0.32), inset 0 1px 0 rgba(255, 255, 255, 0.22);
+}
+
+.btn-liquid {
+  position: relative;
+  overflow: hidden;
+  transition: transform 220ms cubic-bezier(0.16, 1, 0.3, 1), box-shadow 220ms cubic-bezier(0.16, 1, 0.3, 1), background 200ms ease, opacity 200ms ease;
+}
+
+.btn-liquid:hover {
+  transform: translate3d(0, -1.5px, 0);
+}
+
+.btn-liquid:active {
+  transform: translate3d(0, 0, 0) scale(0.985);
+}
+
+.btn-liquid::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  width: 48%;
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.28), transparent);
+  transform: translate3d(-150%, 0, 0) skewX(-20deg);
+  pointer-events: none;
+}
+
+.btn-liquid:hover::after {
+  animation: sheenSweep 0.78s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.btn-liquid-violet {
+  background: linear-gradient(135deg, #7C3AED 0%, #9333EA 52%, #6366F1 100%);
+  color: #FFFFFF;
+  box-shadow: 0 12px 28px -8px rgba(124, 58, 237, 0.55), inset 0 1px 0 rgba(255, 255, 255, 0.28);
+}
+
+.btn-liquid-violet:hover {
+  box-shadow: 0 16px 36px -8px rgba(147, 51, 234, 0.72), inset 0 1px 0 rgba(255, 255, 255, 0.38);
+}
+
+.text-gradient-violet {
+  background: linear-gradient(110deg, #C4B5FD 0%, #A855F7 42%, #F0ABFC 78%, #FDE68A 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.dark .glass-input {
+  background: rgba(11, 15, 36, 0.65);
+  border-color: rgba(255, 255, 255, 0.14);
+}
+
+/* ================= REDUCED MOTION & TYPOGRAPHY ================= */
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.text-balance {
+  text-wrap: balance;
+}
